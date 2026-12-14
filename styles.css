@@ -38,6 +38,8 @@ body {
   background-color: var(--bg-light);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 img {
@@ -1203,10 +1205,10 @@ ul {
 }
 
 .collab-card img {
+  width: 120px;
+  height: 58px;
   max-width: 120px;
   max-height: 58px;
-  width: auto;
-  height: auto;
   object-fit: contain;
 }
 
