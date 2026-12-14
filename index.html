@@ -9,7 +9,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Agrícola del Altiplano | Soluciones para el Campo">
-  <meta property="og:description" content="Fertilizantes foliares, plaguicidas, semillas y equipos de aspersión con asesoría técnica especializada en Hidalgo y la región del Altiplano.">
+  <meta property="og:description" content="Fertilizantes foliares, plaguicidas, semillas y equipos de aspersión para la región del Altiplano.">
   <meta property="og:type" content="website">
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -39,13 +39,13 @@
       <nav class="nav" id="navMenu" aria-label="Navegación principal">
         <ul class="nav-list">
           <li><a href="#inicio" class="nav-link">Inicio</a></li>
-          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
           <li><a href="#productos" class="nav-link">Productos</a></li>
-          <li><a href="#equipos" class="nav-link">Aspersión y Refacciones</a></li>
+          <li><a href="#colaboradores" class="nav-link">Colaboradores</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
           <li><a href="#preguntas" class="nav-link">Preguntas</a></li>
-          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+          <li><a href="#contacto" class="nav-link">Cobertura</a></li>
         </ul>
-        <a href="#contacto" class="btn btn-primary btn-sm nav-cta">Solicitar Información</a>
+        <a href="#contacto" class="btn btn-primary btn-sm nav-cta coverage-cta is-hidden" id="navCoverageBtn">Contáctanos</a>
       </nav>
     </div>
   </header>
@@ -62,7 +62,7 @@
           </span>
           <h1>Impulsamos la productividad de tu campo con <span class="text-accent">insumos confiables</span></h1>
           <p class="hero-lead">
-            En <strong>Agrícola del Altiplano</strong> somos tu aliado en fertilizantes foliares, plaguicidas, semillas certificadas y equipos de aspersión. Atendemos a productores y distribuidores con respaldo técnico y disponibilidad inmediata.
+            En <strong>Agrícola del Altiplano</strong> somos tu aliado en fertilizantes foliares, plaguicidas, semillas certificadas y equipos de aspersión. Atendemos a productores y distribuidores con productos originales y disponibilidad inmediata.
           </p>
           <div class="hero-actions">
             <a href="#productos" class="btn btn-primary btn-lg">Explorar Líneas de Producto</a>
@@ -74,8 +74,8 @@
               <span>Nutrición, Protección, Semillas y Equipos</span>
             </div>
             <div class="metric">
-              <strong>Asesoría</strong>
-              <span>Orientación técnica para cada cultivo</span>
+              <strong>Inventario</strong>
+              <span>Amplia variedad de marcas y líneas</span>
             </div>
             <div class="metric">
               <strong>Cobertura</strong>
@@ -124,7 +124,7 @@
               </li>
             </ul>
             <div class="hero-card-footer">
-              <span>Asesoría especializada para tu cultivo</span>
+              <span>Insumos confiables para cada ciclo</span>
               <a href="#productos" class="hero-phone-link">Ver catálogo →</a>
             </div>
           </div>
@@ -132,8 +132,215 @@
       </div>
     </section>
 
-    <!-- Nosotros -->
-    <section class="section section-light" id="nosotros">
+    <!-- 1. Líneas de Producto -->
+    <section class="section section-tinted" id="productos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Catálogo Informativo</span>
+          <h2>Nuestras Líneas de Producto</h2>
+          <p>
+            Conoce las principales categorías que manejamos en <strong>Agrícola del Altiplano</strong>. Contáctanos para consultar disponibilidad, presentaciones y recomendaciones de uso.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar líneas de producto">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todas las líneas</button>
+          <button class="filter-btn" data-filter="nutricion" role="tab" aria-selected="false">Fertilizantes Foliares</button>
+          <button class="filter-btn" data-filter="proteccion" role="tab" aria-selected="false">Plaguicidas</button>
+          <button class="filter-btn" data-filter="semillas" role="tab" aria-selected="false">Semillas</button>
+          <button class="filter-btn" data-filter="equipos" role="tab" aria-selected="false">Aspersión y Refacciones</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card is-open" data-category="nutricion">
+            <button class="product-toggle" type="button" aria-expanded="true">
+              <div class="product-top">
+                <span class="product-tag tag-green">Nutrición Vegetal</span>
+                <h3>Fertilizantes Foliares</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Soluciones líquidas y solubles ricas en nitrógeno, fósforo, potasio, aminoácidos y micronutrientes quelatados para cada etapa del cultivo.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Foliares líquidos y solubles: <strong class="prod-name">Bayfolan Forte</strong>, <strong class="prod-name">Hervifer</strong></li>
+                <li>Bioestimulantes y algas: <strong class="prod-name">Biozyme TF</strong>, <strong class="prod-name">Progrow</strong></li>
+                <li>Enraizadores profesionales: <strong class="prod-name">Rootex</strong>, <strong class="prod-name">Raizal 400</strong></li>
+                <li>Especialidad: <strong class="prod-name">Multi-K</strong>, <strong class="prod-name">Poly-Feed</strong>, <strong class="prod-name">Ultrasol</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card is-open" data-category="proteccion">
+            <button class="product-toggle" type="button" aria-expanded="true">
+              <div class="product-top">
+                <span class="product-tag tag-amber">Protección de Cultivos</span>
+                <h3>Herbicidas</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Control selectivo y no selectivo de malezas de hoja ancha y angosta en preemergencia y postemergencia para proteger el rendimiento.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Sistémicos y de contacto: <strong class="prod-name">Faena Fuerte</strong>, <strong class="prod-name">Finale Ultra</strong>, <strong class="prod-name">Jornal</strong></li>
+                <li>Maíz y granos: <strong class="prod-name">Callisto Xtra</strong>, <strong class="prod-name">Gesaprim</strong>, <strong class="prod-name">Nicoking</strong></li>
+                <li>Hoja ancha y potrero: <strong class="prod-name">Tordon 472</strong>, <strong class="prod-name">Banvel</strong>, <strong class="prod-name">Amina 4</strong></li>
+                <li>Coadyuvantes y acidificantes: <strong class="prod-name">Inex-A</strong>, <strong class="prod-name">Index</strong>, <strong class="prod-name">Prolux</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card is-open" data-category="proteccion">
+            <button class="product-toggle" type="button" aria-expanded="true">
+              <div class="product-top">
+                <span class="product-tag tag-amber">Protección de Cultivos</span>
+                <h3>Insecticidas y Fungicidas</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Manejo integrado contra plagas chupadoras, masticadoras y enfermedades foliares o de raíz que amenazan tu cosecha.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Insecticidas: <strong class="prod-name">Karate Zeon</strong>, <strong class="prod-name">Coragen</strong>, <strong class="prod-name">Lannate 90</strong>, <strong class="prod-name">Confidor Blue</strong></li>
+                <li>Amplio espectro: <strong class="prod-name">Carioca 48</strong>, <strong class="prod-name">Lucaban 480</strong>, <strong class="prod-name">Engeo</strong></li>
+                <li>Fungicidas: <strong class="prod-name">Manzate 200</strong>, <strong class="prod-name">Ridomil Gold</strong>, <strong class="prod-name">Amistar 50 WG</strong>, <strong class="prod-name">Captan</strong></li>
+                <li>Bactericidas y biológicos: <strong class="prod-name">Kasumin 4L</strong>, <strong class="prod-name">Agrimy Cu</strong>, <strong class="prod-name">Progranic</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="semillas">
+            <button class="product-toggle" type="button" aria-expanded="false">
+              <div class="product-top">
+                <span class="product-tag tag-earth">Genética Agrícola</span>
+                <h3>Semillas Certificadas</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Semillas seleccionadas por su vigor de germinación, sanidad y adaptabilidad a los climas de altura y temporal del Altiplano.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Alfalfa peletizada: <strong class="prod-name">San Miguelito</strong>, <strong class="prod-name">CUF 101</strong>, <strong class="prod-name">Moapa</strong></li>
+                <li>Forrajes y pastos: <strong class="prod-name">Sorgo Honey Graze</strong>, <strong class="prod-name">Rye Grass Anual</strong></li>
+                <li>Hortalizas: <strong class="prod-name">Calabaza</strong>, <strong class="prod-name">Cilantro</strong>, <strong class="prod-name">Espinaca</strong>, <strong class="prod-name">Rábano</strong>, <strong class="prod-name">Betabel</strong></li>
+                <li>Líneas reconocidas: <strong class="prod-name">Emerald</strong>, <strong class="prod-name">Caloro</strong>, <strong class="prod-name">Pacifica</strong>, <strong class="prod-name">Norton</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="equipos">
+            <button class="product-toggle" type="button" aria-expanded="false">
+              <div class="product-top">
+                <span class="product-tag tag-slate">Aplicación</span>
+                <h3>Aspersoras Manuales</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Equipos de aspersión resistentes y ergonómicos para aplicaciones precisas en campo, invernadero y huerta.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Mochilas de 15 L: <strong class="prod-name">Swissmex 425 Tapa Roja</strong>, <strong class="prod-name">Lola Safe</strong>, <strong class="prod-name">Gloria</strong>, <strong class="prod-name">Cosmos</strong></li>
+                <li>Mochilas de 20 L: <strong class="prod-name">Lola Safe 20 L</strong>, <strong class="prod-name">Pacto 20 L</strong></li>
+                <li>Compresión de 1 L a 9 L: <strong class="prod-name">Pacto</strong>, <strong class="prod-name">Scorpion</strong></li>
+                <li>Equipos para uso agrícola intensivo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="equipos">
+            <button class="product-toggle" type="button" aria-expanded="false">
+              <div class="product-top">
+                <span class="product-tag tag-slate">Mantenimiento</span>
+                <h3>Boquillas y Refacciones</h3>
+              </div>
+              <span class="product-chevron" aria-hidden="true">▾</span>
+            </button>
+            <p>Surtido completo de refacciones originales para mantener tus equipos de aspersión calibrados y sin fugas durante toda la temporada.</p>
+            <div class="product-collapse">
+              <ul class="product-list">
+                <li>Boquillas de abanico en latón y aluminio: <strong class="prod-name">02</strong>, <strong class="prod-name">03</strong>, <strong class="prod-name">04</strong>, <strong class="prod-name">4 salidas</strong></li>
+                <li>Boquereles calibrados <strong class="prod-name">Varef</strong> y porta-boquillas</li>
+                <li>Kits de <strong class="prod-name">empaques</strong>, <strong class="prod-name">o-rings</strong>, <strong class="prod-name">estoperos</strong> y <strong class="prod-name">pistones</strong></li>
+                <li><strong class="prod-name">Tubos de bombeo</strong>, <strong class="prod-name">cilindros</strong>, <strong class="prod-name">palancas</strong> y <strong class="prod-name">varillas</strong></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="stewardship-box stewardship-standalone">
+          <strong>Uso responsable de agroquímicos:</strong> Recomendamos siempre leer la etiqueta del fabricante, respetar las dosis indicadas y utilizar el equipo de protección personal adecuado durante cada aplicación.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Colaboradores -->
+    <section class="section section-light" id="colaboradores">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Alianzas Comerciales</span>
+          <h2>Colaboradores</h2>
+          <p>
+            Trabajamos de la mano con laboratorios, fabricantes y casas semilleras de prestigio para ofrecer insumos confiables en cada ciclo agrícola.
+          </p>
+        </div>
+
+        <div class="carousel-wrapper" aria-label="Carrusel de marcas colaboradoras">
+          <button class="carousel-btn carousel-prev" id="carouselPrev" type="button" aria-label="Colaborador anterior">‹</button>
+          <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/bayer.svg" alt="Bayer CropScience" loading="lazy">
+                <span>Bayer</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/syngenta.svg" alt="Syngenta" loading="lazy">
+                <span>Syngenta</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/corteva.svg" alt="Corteva Agriscience" loading="lazy">
+                <span>Corteva</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/basf.svg" alt="BASF" loading="lazy">
+                <span>BASF</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/adama.svg" alt="ADAMA" loading="lazy">
+                <span>ADAMA</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/fmc.svg" alt="FMC Agroquímica" loading="lazy">
+                <span>FMC</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/upl.png" alt="UPL Agro" loading="lazy">
+                <span>UPL Agro</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/cosmocel.png" alt="Cosmocel" loading="lazy">
+                <span>Cosmocel</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/swissmex.png" alt="Swissmex Rapid" loading="lazy">
+                <span>Swissmex</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/haifa.png" alt="Haifa" loading="lazy">
+                <span>Haifa</span>
+              </div>
+              <div class="collab-card">
+                <img src="assets/img/colaboradores/sqm.png" alt="SQM" loading="lazy">
+                <span>SQM</span>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-btn carousel-next" id="carouselNext" type="button" aria-label="Siguiente colaborador">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Quiénes Somos -->
+    <section class="section section-tinted" id="nosotros">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Quiénes Somos</span>
@@ -156,8 +363,8 @@
             <div class="pillar-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
             </div>
-            <h3>Atención y Asesoría Cercana</h3>
-            <p>Te orientamos en la selección del fertilizante, plaguicida o semilla adecuada según la etapa de tu cultivo y las condiciones de tu parcela.</p>
+            <h3>Asesoría Técnica en Sucursal</h3>
+            <p>Te orientamos directamente en mostrador sobre el fertilizante, plaguicida o semilla adecuada para tu cultivo (atención en tienda, no a domicilio).</p>
           </article>
 
           <article class="pillar-card">
@@ -171,166 +378,8 @@
       </div>
     </section>
 
-    <!-- Líneas de Producto -->
-    <section class="section section-tinted" id="productos">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Catálogo Informativo</span>
-          <h2>Nuestras Líneas de Producto</h2>
-          <p>
-            Conoce las principales categorías que manejamos en <strong>Agrícola del Altiplano</strong>. Contáctanos para consultar disponibilidad, presentaciones y recomendaciones de uso.
-          </p>
-        </div>
-
-        <div class="filter-bar" role="tablist" aria-label="Filtrar líneas de producto">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todas las líneas</button>
-          <button class="filter-btn" data-filter="nutricion" role="tab" aria-selected="false">Fertilizantes Foliares</button>
-          <button class="filter-btn" data-filter="proteccion" role="tab" aria-selected="false">Plaguicidas</button>
-          <button class="filter-btn" data-filter="semillas" role="tab" aria-selected="false">Semillas</button>
-          <button class="filter-btn" data-filter="equipos" role="tab" aria-selected="false">Aspersión y Refacciones</button>
-        </div>
-
-        <div class="products-grid" id="productsGrid">
-          <article class="product-card" data-category="nutricion">
-            <div class="product-top">
-              <span class="product-tag tag-green">Nutrición Vegetal</span>
-              <h3>Fertilizantes Foliares</h3>
-            </div>
-            <p>Soluciones líquidas y solubles ricas en nitrógeno, fósforo, potasio y micronutrientes quelatados para corregir deficiencias rápidamente.</p>
-            <ul class="product-list">
-              <li>Arrancadores y enraizadores</li>
-              <li>Fórmulas para desarrollo vegetativo</li>
-              <li>Llenado de grano y fructificación</li>
-              <li>Bioestimulantes y aminoácidos</li>
-            </ul>
-          </article>
-
-          <article class="product-card" data-category="proteccion">
-            <div class="product-top">
-              <span class="product-tag tag-amber">Protección de Cultivos</span>
-              <h3>Herbicidas</h3>
-            </div>
-            <p>Control selectivo y no selectivo de malezas de hoja ancha y angosta en preemergencia y postemergencia para proteger el rendimiento.</p>
-            <ul class="product-list">
-              <li>Herbicidas sistémicos y de contacto</li>
-              <li>Selectivos para granos y hortalizas</li>
-              <li>Control de maleza difícil</li>
-              <li>Coadyuvantes y reguladores de pH</li>
-            </ul>
-          </article>
-
-          <article class="product-card" data-category="proteccion">
-            <div class="product-top">
-              <span class="product-tag tag-amber">Protección de Cultivos</span>
-              <h3>Insecticidas y Fungicidas</h3>
-            </div>
-            <p>Manejo integrado contra plagas chupadoras, masticadoras y enfermedades foliares o de raíz que amenazan tu cosecha.</p>
-            <ul class="product-list">
-              <li>Insecticidas de amplio espectro y selectivos</li>
-              <li>Fungicidas preventivos y curativos</li>
-              <li>Tratamiento de semilla y suelo</li>
-              <li>Bactericidas y acaricidas</li>
-            </ul>
-          </article>
-
-          <article class="product-card" data-category="semillas">
-            <div class="product-top">
-              <span class="product-tag tag-earth">Genética Agrícola</span>
-              <h3>Semillas Certificadas</h3>
-            </div>
-            <p>Semillas seleccionadas por su vigor de germinación, sanidad y adaptabilidad a los climas de altura y temporal del Altiplano.</p>
-            <ul class="product-list">
-              <li>Maíz y granos básicos</li>
-              <li>Forrajes y pastos</li>
-              <li>Hortalizas de ciclo adaptable</li>
-              <li>Variedades tolerantes a estrés hídrico</li>
-            </ul>
-          </article>
-
-          <article class="product-card" data-category="equipos">
-            <div class="product-top">
-              <span class="product-tag tag-slate">Aplicación</span>
-              <h3>Aspersoras Manuales</h3>
-            </div>
-            <p>Equipos de aspersión resistentes y ergonómicos para aplicaciones precisas en campo, invernadero y huerta.</p>
-            <ul class="product-list">
-              <li>Mochilas de 15 L y 20 L (líneas 425, Lola, Pacto, Cosmos, Gloria)</li>
-              <li>Aspersoras de compresión de 1 L a 9 L</li>
-              <li>Tanques de alta durabilidad</li>
-              <li>Equipos para uso agrícola intensivo</li>
-            </ul>
-          </article>
-
-          <article class="product-card" data-category="equipos">
-            <div class="product-top">
-              <span class="product-tag tag-slate">Mantenimiento</span>
-              <h3>Boquillas y Refacciones</h3>
-            </div>
-            <p>Surtido completo de refacciones originales para mantener tus equipos de aspersión calibrados y sin fugas durante toda la temporada.</p>
-            <ul class="product-list">
-              <li>Boquillas de abanico en latón y aluminio</li>
-              <li>Boquereles calibrados (02, 03, 04)</li>
-              <li>Kits de empaques, o-rings y pistones</li>
-              <li>Tubos de bombeo, cilindros y varillas</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sección de Presentaciones y Equipos -->
-    <section class="section section-light" id="equipos">
-      <div class="container split-section">
-        <div class="split-content">
-          <span class="section-tag">Presentaciones y Servicio</span>
-          <h2>El formato adecuado para cada escala de producción</h2>
-          <p>
-            Ya sea que manejes un pequeño predio o decenas de hectáreas, contamos con presentaciones prácticas y seguras para facilitar el almacenamiento y la dosificación en campo.
-          </p>
-          <div class="formats-grid">
-            <div class="format-chip">
-              <strong>Sacos y Bultos</strong>
-              <span>Granulados y semillas</span>
-            </div>
-            <div class="format-chip">
-              <strong>Tambos y Cubetas</strong>
-              <span>19 L, 20 L y 200 L</span>
-            </div>
-            <div class="format-chip">
-              <strong>Garrafas y Botellas</strong>
-              <span>1 L, 5 L y 10 L</span>
-            </div>
-            <div class="format-chip">
-              <strong>Sobres y Piezas</strong>
-              <span>Dosis exactas y refacciones</span>
-            </div>
-          </div>
-          <div class="stewardship-box">
-            <strong>Uso responsable de agroquímicos:</strong> Recomendamos siempre leer la etiqueta del fabricante, respetar las dosis indicadas y utilizar el equipo de protección personal adecuado durante cada aplicación.
-          </div>
-        </div>
-
-        <div class="split-panel">
-          <div class="info-highlight-card">
-            <h3>¿Buscas un producto o refacción en específico?</h3>
-            <p>
-              Nuestro equipo en almacén y ventas puede confirmar existencias, compatibilidades y tiempos de entrega directamente contigo.
-            </p>
-            <div class="highlight-contacts">
-              <a href="#productos" class="btn btn-primary btn-block">
-                Explorar Líneas de Producto
-              </a>
-              <a href="#preguntas" class="btn btn-outline-dark btn-block">
-                Ver Preguntas Frecuentes
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Preguntas Frecuentes -->
-    <section class="section section-tinted" id="preguntas">
+    <section class="section section-light" id="preguntas">
       <div class="container faq-container">
         <div class="section-header">
           <span class="section-tag">Dudas Comunes</span>
@@ -355,7 +404,7 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
-              <p>Puedes comunicarte con tu asesor comercial habitual o acudir directamente con nuestro equipo de ventas indicando el producto, cultivo o refacción que necesitas.</p>
+              <p>Puedes comunicarte directamente con nuestro equipo de ventas indicando el producto, presentación o refacción que necesitas.</p>
             </div>
           </div>
 
@@ -389,7 +438,7 @@
           <span class="section-tag section-tag-light">Atención y Cobertura</span>
           <h2>Respaldo confiable en cada ciclo agrícola</h2>
           <p class="contact-desc">
-            En <strong>Agrícola del Altiplano</strong> acompañamos a productores, ranchos y distribuidores con insumos de calidad y orientación técnica oportuna.
+            En <strong>Agrícola del Altiplano</strong> acompañamos a productores, ranchos y distribuidores con insumos de calidad y surtido oportuno.
           </p>
 
           <div class="contact-cards">
@@ -408,8 +457,8 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
               </div>
               <div>
-                <strong>Asesoría Comercial</strong>
-                <p>Atención a productores individuales, ranchos y puntos de venta.</p>
+                <strong>Asesoría Técnica en Tienda</strong>
+                <p>Orientación en mostrador para productores, ranchos y puntos de venta (sin servicio a domicilio).</p>
               </div>
             </div>
 
@@ -423,42 +472,33 @@
               </div>
             </div>
           </div>
+
+          <div class="coverage-status is-hidden" id="coverageStatus">
+            <span class="coverage-dot" aria-hidden="true"></span>
+            <span id="coverageText">Cobertura disponible en tu zona.</span>
+            <div class="coverage-actions">
+              <a href="#" id="coverageEmailBtn" class="btn btn-primary btn-sm">Enviar correo</a>
+              <a href="https://maps.app.goo.gl/Tn6Dsm2EQUH5kYey6" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Google Maps ↗</a>
+            </div>
+          </div>
         </div>
 
         <div class="contact-map-card">
           <div class="map-header">
-            <h3>Resumen de Servicios</h3>
+            <h3>Ubicación y Cobertura</h3>
+            <a href="https://maps.app.goo.gl/Tn6Dsm2EQUH5kYey6" target="_blank" rel="noopener noreferrer" class="map-external">
+              Abrir en Google Maps ↗
+            </a>
           </div>
-          <ul class="hero-checklist">
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <div>
-                <strong>Surtido en Almacén</strong>
-                <small>Control de inventario organizado para entregas ágiles</small>
-              </div>
-            </li>
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <div>
-                <strong>Variedad de Presentaciones</strong>
-                <small>Desde piezas y sobres hasta sacos, cubetas y tambos</small>
-              </div>
-            </li>
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <div>
-                <strong>Equipos y Refacciones</strong>
-                <small>Soporte para mantenimiento de aspersoras manuales</small>
-              </div>
-            </li>
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <div>
-                <strong>Atención Personalizada</strong>
-                <small>Seguimiento directo con nuestros vendedores</small>
-              </div>
-            </li>
-          </ul>
+          <div class="map-frame-wrap">
+            <iframe
+              title="Ubicación de Agrícola del Altiplano en Google Maps"
+              src="https://www.google.com/maps?q=Agr%C3%ADcola+del+Altiplano&ll=19.8772356,-98.8136451&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
         </div>
       </div>
     </section>
@@ -476,9 +516,9 @@
       </div>
       <div class="footer-links">
         <a href="#inicio">Inicio</a>
-        <a href="#nosotros">Nosotros</a>
         <a href="#productos">Productos</a>
-        <a href="#equipos">Equipos</a>
+        <a href="#colaboradores">Colaboradores</a>
+        <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Cobertura</a>
       </div>
       <div class="footer-copy">
