@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(tick);
   }
 
-  // Verificación automática de zona de cobertura por IP (Hidalgo, EdoMex, Tlaxcala, Puebla, CDMX)
+  // Verificación automática de zona de cobertura por IP (solo Hidalgo por ahora)
   const normalizeText = (value) =>
     String(value || '')
       .normalize('NFD')
@@ -169,40 +169,75 @@ document.addEventListener('DOMContentLoaded', () => {
       .toLowerCase()
       .trim();
 
-  const ALLOWED_REGIONS = new Set([
-    'hidalgo',
-    'estado de mexico',
-    'state of mexico',
-    'mexico',
-    'tlaxcala',
-    'puebla',
-    'ciudad de mexico',
-    'mexico city',
-    'cdmx',
-    'distrito federal',
-  ]);
+  const ALLOWED_KEYWORDS = ['hidalgo'];
+
+  const isAllowedRegion = (region) => {
+    const regionNorm = normalizeText(region);
+    if (!regionNorm) return false;
+    return ALLOWED_KEYWORDS.some((kw) => regionNorm.includes(kw));
+  };
+
+  const fetchGeoInfo = async () => {
+    try {
+      const res = await fetch('https://ipwho.is/');
+      if (res.ok) {
+        const d = await res.json();
+        if (d && d.success !== false && d.country_code) {
+          return { countryCode: d.country_code, region: d.region };
+        }
+      }
+    } catch {
+      // Intentar proveedor de respaldo
+    }
+
+    try {
+      const res = await fetch('https://ipapi.co/json/');
+      if (res.ok) {
+        const d = await res.json();
+        if (d && !d.error && d.country_code) {
+          return { countryCode: d.country_code, region: d.region };
+        }
+      }
+    } catch {
+      // Sin respuesta de geolocalización
+    }
+
+    return null;
+  };
 
   const checkCoverageZone = async () => {
     try {
-      const response = await fetch('https://ipwho.is/');
-      if (!response.ok) return;
-      const data = await response.json();
-      if (!data || data.success === false || data.country_code !== 'MX') return;
+      const geo = await fetchGeoInfo();
+      if (!geo || geo.countryCode !== 'MX') return;
 
-      const regionNorm = normalizeText(data.region);
-      if (ALLOWED_REGIONS.has(regionNorm)) {
+      if (isAllowedRegion(geo.region)) {
         document.querySelectorAll('.coverage-cta').forEach((el) => el.classList.remove('is-hidden'));
         const statusBox = document.getElementById('coverageStatus');
         const statusText = document.getElementById('coverageText');
         const emailBtn = document.getElementById('coverageEmailBtn');
         const contactEmail = ['avilaventas', 'hotmail.com'].join('@');
 
-        if (statusText && data.region) {
-          statusText.textContent = `Cobertura disponible en tu zona (${data.region}).`;
+        if (statusText) {
+          statusText.textContent = 'Zona disponible para atención';
         }
         if (emailBtn) {
-          emailBtn.href = `mailto:${contactEmail}?subject=${encodeURIComponent('Solicitud de información - Agrícola del Altiplano')}`;
-          emailBtn.textContent = contactEmail;
+          const subject = 'Solicitud de información - Agrícola del Altiplano';
+          const body = [
+            'Hola, equipo de Agrícola del Altiplano.',
+            '',
+            'Me gustaría solicitar información / cotización sobre los siguientes productos:',
+            '',
+            '- Producto(s) o línea de interés: ',
+            '- Presentación o cantidad aproximada: ',
+            '- Cultivo (opcional): ',
+            '- Municipio / Localidad: ',
+            '- Nombre y teléfono de contacto: ',
+            '',
+            'Quedo atento(a) a su respuesta. ¡Gracias!',
+          ].join('\n');
+
+          emailBtn.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          emailBtn.textContent = 'Enviar correo';
         }
         if (statusBox) {
           statusBox.classList.remove('is-hidden');
