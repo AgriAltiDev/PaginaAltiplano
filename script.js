@@ -215,7 +215,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const statusBox = document.getElementById('coverageStatus');
         const statusText = document.getElementById('coverageText');
         const emailBtn = document.getElementById('coverageEmailBtn');
-        const contactEmail = ['avilaventas', 'hotmail.com'].join('@');
+        const copyBtn = document.getElementById('copyEmailBtn');
+        const contactEmail = ['contacto', 'agricoladelaltiplano.mx'].join('@');
 
         if (statusText) {
           statusText.textContent = 'Zona disponible para atención';
@@ -237,7 +238,20 @@ document.addEventListener('DOMContentLoaded', () => {
           ].join('\n');
 
           emailBtn.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-          emailBtn.textContent = 'Enviar correo';
+          emailBtn.textContent = contactEmail;
+        }
+        if (copyBtn) {
+          copyBtn.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(contactEmail);
+              copyBtn.textContent = '✓ Copiado';
+              setTimeout(() => {
+                copyBtn.textContent = 'Copiar correo';
+              }, 2200);
+            } catch {
+              copyBtn.textContent = contactEmail;
+            }
+          });
         }
         if (statusBox) {
           statusBox.classList.remove('is-hidden');
